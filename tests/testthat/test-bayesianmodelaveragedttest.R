@@ -5,7 +5,7 @@ test_that("Rows without a group are excluded", {
   dataset <- data.frame(y = c(3, 5, 6, 8, 10, 11, 12, 13, 1),
                         g = factor(c("a", "a", "a", "a", "b", "b", "b", "b", NA)))
 
-  jaspFile <- testthat::test_path("..", "..", "examples", "Model-Averaged Bayesian t-Tests.jasp")
+  jaspFile <- jaspTools::examplePath("Model-Averaged Bayesian t-Tests.jasp", source = "other")
   options  <- jaspTools::analysisOptions(jaspFile)[[1]]
   options$dependent <- "y"
   options$group     <- "g"
