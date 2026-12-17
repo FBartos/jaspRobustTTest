@@ -1,12 +1,12 @@
-context("Example: Model-Averaged Bayesian t-Tests")
+context("Other: Model-Averaged Bayesian t-Tests")
 skip_on_os("mac") # MCMC sampling via Stan does not match across OS
 # This test file was auto-generated from a JASP example file.
-# The JASP file is stored in the module's examples/ folder.
+# The JASP file is stored in tests/testthat/jaspfiles/other/.
 
 test_that("BayesianModelAveragedTTest (analysis 1) results match", {
 
   # Load from JASP example file
-  jaspFile <- testthat::test_path("..", "..", "examples", "Model-Averaged Bayesian t-Tests.jasp")
+  jaspFile <- jaspTools::examplePath("Model-Averaged Bayesian t-Tests.jasp", source = "other")
   opts <- jaspTools::analysisOptions(jaspFile)[[1]]
   dataset <- jaspTools::extractDatasetFromJASPFile(jaspFile)
 
@@ -84,7 +84,7 @@ test_that("BayesianModelAveragedTTest (analysis 1) results match", {
 test_that("RobustBayesianModelAveragedTTest (analysis 2) results match", {
 
   # Load from JASP example file
-  jaspFile <- testthat::test_path("..", "..", "examples", "Model-Averaged Bayesian t-Tests.jasp")
+  jaspFile <- jaspTools::examplePath("Model-Averaged Bayesian t-Tests.jasp", source = "other")
   opts <- jaspTools::analysisOptions(jaspFile)[[2]]
   dataset <- jaspTools::extractDatasetFromJASPFile(jaspFile)
 

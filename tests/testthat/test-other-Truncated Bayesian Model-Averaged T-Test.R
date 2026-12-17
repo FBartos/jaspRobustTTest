@@ -1,12 +1,12 @@
-context("Example: Truncated Bayesian Model-Averaged T-Test")
+context("Other: Truncated Bayesian Model-Averaged T-Test")
 
 # This test file was auto-generated from a JASP example file.
-# The JASP file is stored in the module's examples/ folder.
+# The JASP file is stored in tests/testthat/jaspfiles/other/.
 
 test_that("TruncatedBayesianModelAveragedTTest (analysis 2) results match", {
 
   # Load from JASP example file
-  jaspFile <- testthat::test_path("..", "..", "examples", "Truncated Bayesian Model-Averaged T-Test.jasp")
+  jaspFile <- jaspTools::examplePath("Truncated Bayesian Model-Averaged T-Test.jasp", source = "other")
   opts <- jaspTools::analysisOptions(jaspFile)[[2]]
   dataset <- jaspTools::extractDatasetFromJASPFile(jaspFile)
 
@@ -31,7 +31,7 @@ test_that("TruncatedBayesianModelAveragedTTest (analysis 2) results match", {
 test_that("TruncatedBayesianModelAveragedTTest (analysis 3) results match", {
 
   # Load from JASP example file
-  jaspFile <- testthat::test_path("..", "..", "examples", "Truncated Bayesian Model-Averaged T-Test.jasp")
+  jaspFile <- jaspTools::examplePath("Truncated Bayesian Model-Averaged T-Test.jasp", source = "other")
   opts <- jaspTools::analysisOptions(jaspFile)[[3]]
   dataset <- jaspTools::extractDatasetFromJASPFile(jaspFile)
 
