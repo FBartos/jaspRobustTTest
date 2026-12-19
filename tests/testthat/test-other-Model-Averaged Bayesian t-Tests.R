@@ -12,7 +12,7 @@ test_that("BayesianModelAveragedTTest (analysis 1) results match", {
 
   # Encode and run analysis
   encoded <- jaspTools:::encodeOptionsAndDataset(opts, dataset)
-  set.seed(1)
+  withr::local_seed(1, .rng_sample_kind = "Rounding")
   results <- jaspTools::runAnalysis("BayesianModelAveragedTTest", encoded$dataset, encoded$options, encodedDataset = TRUE)
 
   # manual tests for complete output, MCMC sampling via Stan does not match across OS, tests generated on windows
@@ -90,7 +90,7 @@ test_that("RobustBayesianModelAveragedTTest (analysis 2) results match", {
 
   # Encode and run analysis
   encoded <- jaspTools:::encodeOptionsAndDataset(opts, dataset)
-  set.seed(1)
+  withr::local_seed(1, .rng_sample_kind = "Rounding")
   results <- jaspTools::runAnalysis("RobustBayesianModelAveragedTTest", encoded$dataset, encoded$options, encodedDataset = TRUE)
 
   # manual tests for complete output, MCMC sampling via Stan does not match across OS, tests generated on windows
